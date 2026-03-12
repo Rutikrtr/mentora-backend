@@ -16,11 +16,10 @@ cp .env.example .env
 Fill in your `.env`:
 
 ```env
-PORT=5000
-MONGO_URI=mongodb://localhost:27017/mentora
+MONGO_URI=provided_on_yur_mail
 JWT_SECRET=any_long_random_string
 JWT_EXPIRES_IN=7d
-GROQ_API_KEY=your_groq_api_key
+GROQ_API_KEY=provided_on_yur_mail
 ```
 
 > Get a free Groq API key at [console.groq.com](https://console.groq.com) — no credit card needed.
